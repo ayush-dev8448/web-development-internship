@@ -16,7 +16,11 @@ A four-week web development internship project covering HTML, CSS, JavaScript an
 - Tested on iPhone SE and iPhone 16 Pro Max.
 
 ### Week 3 - JavaScript
-- Pending
+- Implemented Dark and Light Mode toggle.
+- Added contact form email validation.
+- Created a dynamic Back to Top button.
+- Used variables, functions and event listeners.
+- Tested all three interactive features.
 
 ### Week 4 - Website Deployment
 - Pending
