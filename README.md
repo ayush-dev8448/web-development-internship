@@ -22,13 +22,9 @@ A four-week web development internship project covering HTML, CSS, JavaScript an
 - Used variables, functions and event listeners.
 - Tested all three interactive features.
 
-
 ### Week 4 - Website Deployment
-- Successfully deployed the portfolio using GitHub Pages.
-- Tested desktop and mobile responsiveness.
-- Evaluated website performance using Google PageSpeed Insights.
-- Achieved a performance score of 99 on mobile and 100 on desktop.
-- Identified five future website improvements.
+- Completed in a separate GitHub repository: Week-4-Portfolio.
+- Successfully published the final portfolio using GitHub Pages.
 
 ## Internship Status
 
