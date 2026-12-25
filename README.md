@@ -22,5 +22,24 @@ A four-week web development internship project covering HTML, CSS, JavaScript an
 - Used variables, functions and event listeners.
 - Tested all three interactive features.
 
+
 ### Week 4 - Website Deployment
-- Pending
+- Successfully deployed the portfolio using GitHub Pages.
+- Tested desktop and mobile responsiveness.
+- Evaluated website performance using Google PageSpeed Insights.
+- Achieved a performance score of 99 on mobile and 100 on desktop.
+- Identified five future website improvements.
+
+## Internship Status
+
+All four weeks of the Web Development Winter Internship have been completed.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub
+- GitHub Pages
+- Chrome DevTools
+- Google PageSpeed Insights
