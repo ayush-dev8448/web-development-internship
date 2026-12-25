@@ -525,3 +525,123 @@ button:focus-visible {
     outline: 3px solid #2dd4bf;
     outline-offset: 4px;
 }
+
+/* Week 3 - Theme Toggle */
+
+.nav-links {
+    align-items: center;
+}
+
+#theme-toggle {
+    background-color: #087e83;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+}
+
+#theme-toggle:hover {
+    background-color: #07565d;
+}
+
+
+/* Dark Mode */
+
+body.dark-mode {
+    --background: #0f172a;
+    --text: #e2e8f0;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+body.dark-mode .about,
+body.dark-mode .education,
+body.dark-mode .certifications {
+    background-color: #111827;
+}
+
+body.dark-mode .skill-card,
+body.dark-mode .project-card,
+body.dark-mode .education-card,
+body.dark-mode .certification-card,
+body.dark-mode .contact-form,
+body.dark-mode .social-links {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #f8fafc;
+}
+
+body.dark-mode .hero h2 {
+    color: #99f6e4;
+}
+
+body.dark-mode .social-links a {
+    color: #5eead4;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    color: white;
+    background-color: #0f172a;
+    border-color: #64748b;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #94a3b8;
+}
+
+
+/* Form Validation */
+
+#form-message {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #dc2626;
+}
+
+#form-message.success {
+    color: #15803d;
+}
+
+body.dark-mode #form-message {
+    color: #fca5a5;
+}
+
+body.dark-mode #form-message.success {
+    color: #86efac;
+}
+
+#email[aria-invalid="true"] {
+    border: 2px solid #dc2626;
+}
+
+
+/* Back to Top Button */
+
+#back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #087e83;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    z-index: 1100;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#back-to-top:hover {
+    background-color: #13283d;
+}
